@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest identifier="com.H5PAuthor.REVISI2.5136fc9d-ed70-4553-a0e5-8c1500611f07" version="1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location>
+  </metadata>
+  <organizations default="H5P_Author">
+    <organization identifier="H5P_Author">
+      <title>REVISI 2</title>
+      <item identifier="item_00" identifierref="resource_00">
+        <title>REVISI 2</title>
+        <adlcp:masteryscore>50</adlcp:masteryscore>
+        <metadata>
+          <schema>ADL SCORM</schema>
+          <schemaversion>1.2</schemaversion>
+          <adlcp:location>metadata.xml</adlcp:location>
+        </metadata>
+      </item>
+      <metadata>
+        <schema>ADL SCORM</schema>
+        <schemaversion>1.2</schemaversion>
+        <adlcp:location>metadata.xml</adlcp:location>
+      </metadata>
+    </organization>
+  </organizations>
+  <resources>
+    <metadata>
+      <schema>ADL SCORM</schema>
+      <schemaversion>1.2</schemaversion>
+      <adlcp:location>metadata.xml</adlcp:location>
+    </metadata>
+    <resource identifier="resource_00" type="webcontent" href="index.html" adlcp:scormtype="sco">
+      <metadata>
+        <schema>ADL SCORM</schema>
+        <schemaversion>1.2</schemaversion>
+        <adlcp:location>metadata.xml</adlcp:location>
+      </metadata>
+      <file href="h5p-adaptor.js"/>
+      <file href="images/image-3rYSr3NW.png"/>
+      <file href="images/image-3YhrHpu1.png"/>
+      <file href="images/image-7NG5vpiW.png"/>
+      <file href="images/image-8IHo7fCg.png"/>
+      <file href="images/image-BtwAeHGI.png"/>
+      <file href="images/image-by2nKTpX.png"/>
+      <file href="images/image-FeghH5Eh.png"/>
+      <file href="images/image-givNLjwR.png"/>
+      <file href="images/image-h3SLIwjT.png"/>
+      <file href="images/image-ia6btxSg.png"/>
+      <file href="images/image-jti1cPnt.png"/>
+      <file href="images/image-kEu7LsXC.png"/>
+      <file href="images/image-kHobNSPd.png"/>
+      <file href="images/image-lRKTRlvu.png"/>
+      <file href="images/image-o4lOUT5H.png"/>
+      <file href="images/image-OnBCfDaN.png"/>
+      <file href="images/image-Scse1JHe.png"/>
+      <file href="images/image-SxWCDBEr.png"/>
+      <file href="images/image-uNPJKPN6.png"/>
+      <file href="images/image-vXhgWAe5.png"/>
+      <file href="images/image-wAvPwidi.png"/>
+      <file href="images/image-WJ0fgyCH.png"/>
+      <file href="index.html"/>
+      <file href="SCORM_API_wrapper.js"/>
+      <file href="videos/video-4L0A9aXl.mp4"/>
+      <file href="videos/video-dX8t1KcD.mp4"/>
+      <file href="videos/video-FI73rU7s.mp4"/>
+      <file href="videos/video-FXn3vVYL.mp4"/>
+      <file href="videos/video-rlLvyu3S.mp4"/>
+      <file href="videos/video-ShwEidAO.mp4"/>
+      <file href="videos/video-WPDb9kKj.mp4"/>
+      <file href="videos/video-XftLx7UU.mp4"/>
+      <file href="videos/video-Xnp10AAW.mp4"/>
+    </resource>
+  </resources>
+</manifest>
